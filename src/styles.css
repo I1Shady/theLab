@@ -4,3 +4,48 @@
 @media(max-width:1050px){.sidebar{width:190px;padding-inline:16px}.main-area{margin-left:190px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-copy{width:62%}.hero-figure{width:40%;right:0}}
 @media(max-width:760px){.sidebar{transform:translateX(-100%);transition:transform .25s;width:245px;box-shadow:20px 0 50px #0008}.sidebar.open{transform:translateX(0)}.main-area{margin-left:0}.mobile-menu{display:grid;margin-right:12px}.topbar{padding:0 17px;height:59px;justify-content:flex-start}.breadcrumb{font-size:9px}.top-actions{margin-left:auto;gap:10px}.search-link span,.user-name{display:none}.page-content{padding:18px 16px 40px}.hero-panel{height:400px}.hero-copy{width:100%;padding:33px 22px}.hero-copy h1{font-size:82px}.hero-figure{width:53%;right:-10%;opacity:.48}.hero-foot{font-size:7px}.report-grid,.project-grid,.lower-grid,.detail-columns,.article-layout{grid-template-columns:1fr}.project-card{min-height:200px}.footer{padding:17px;flex-wrap:wrap;font-size:8px}.footer span:nth-child(2){display:none}.article-aside{position:static}.about-card{grid-template-columns:1fr;padding:20px}.about-monogram{height:150px}.timeline-entry{grid-template-columns:1fr;gap:8px}.page-heading h1{font-size:58px}.card-art{width:27%;min-height:170px}.report-body{padding:13px}.report-body h3{font-size:21px}}
 @media(max-width:420px){.hero-copy h1{font-size:70px}.hero-copy h2{font-size:13px;letter-spacing:2px}.hero-figure{right:-22%;width:65%}.hero-foot span{font-size:6px}.card-art{width:24%}.section-title h2{font-size:23px}.topbar{padding:0 10px}}
+
+/* The Lab — visual refinement pass */
+.page-content{width:100%;max-width:1760px;padding:34px clamp(28px,3.2vw,66px) 68px}
+.topbar{padding-inline:clamp(24px,3.2vw,66px)}
+.footer{padding-inline:clamp(24px,3.2vw,66px)}
+.hero-panel{height:clamp(370px,25vw,440px);margin-bottom:52px;background:linear-gradient(105deg,#201a18 0%,#1b1715 47%,#100f0e 100%)}
+.hero-panel:before{background:repeating-linear-gradient(115deg,transparent 0 34px,#ffffff07 35px 36px),radial-gradient(ellipse at 76% 45%,#9c242b24,transparent 42%)}
+.hero-copy{width:57%;padding:clamp(34px,3.5vw,58px) 0 48px clamp(28px,4vw,70px)}
+.hero-copy h1{font-size:clamp(88px,8.5vw,132px);line-height:.7;letter-spacing:-4px;margin:34px 0 22px}
+.hero-copy h2{font-size:clamp(14px,1vw,17px);letter-spacing:4.5px;margin-top:27px}
+.hero-copy p{font-size:12px;line-height:1.85}
+.hero-figure{right:1.5%;width:46%;clip-path:polygon(13% 0,100% 0,100% 100%,0 100%);background:linear-gradient(90deg,transparent 0%,#211b19 17%,#29211e 72%,#171514 100%)}
+.figure-halo{width:min(30vw,390px);height:min(30vw,390px);right:15%;top:5%;border-color:#b23c3b4d;box-shadow:0 0 0 22px #8e3a3410,0 0 0 52px #8e3a3408,0 0 80px #9b28252a}
+.figure-silhouette{right:15%;bottom:-34px;width:clamp(210px,21vw,330px);height:clamp(290px,28vw,420px);border-radius:43% 43% 0 0;background:linear-gradient(100deg,#62564d 0%,#302b28 23%,#171514 68%);filter:none;box-shadow:-35px 0 80px #0009;transform:rotate(-3deg);isolation:isolate}
+.figure-silhouette:before{width:clamp(112px,10vw,155px);height:clamp(132px,12vw,180px);top:clamp(-112px,-8vw,-76px);left:50%;transform:translateX(-50%);border-radius:48% 48% 43% 43%;background:radial-gradient(ellipse at 64% 38%,#655b53 0 8%,#282321 35%,#121110 78%);box-shadow:0 -20px 0 -7px #111,0 0 0 8px #191716}
+.figure-silhouette:after{content:"";position:absolute;z-index:-1;inset:0;border-radius:43% 43% 0 0;background:linear-gradient(115deg,transparent 0 28%,#0909097a 48%,transparent 73%),repeating-linear-gradient(12deg,transparent 0 38px,#ffffff08 39px 40px);clip-path:polygon(20% 0,80% 0,100% 100%,0 100%)}
+.figure-silhouette span{font:900 clamp(21px,2.1vw,31px)/.86 var(--display);letter-spacing:2px;color:#cfc4ba;transform:rotate(-3deg) translateY(28px);text-shadow:3px 4px #090909}
+.figure-silhouette b{color:var(--red)}
+.figure-caption{right:3%;top:15%;font-size:9px;color:#b1a39a}
+.figure-coordinate{position:absolute;bottom:48px;right:4%;z-index:3;color:#8f8279;font:8px/1.8 var(--mono);letter-spacing:1px;text-align:right}
+.hero-stamp{right:3.5%;top:8%;padding:9px 11px;background:#1713128c}
+.hero-foot{height:34px;font-size:9px;letter-spacing:1.3px}
+.section-block{margin-bottom:54px}
+.section-title{margin-bottom:21px}
+.section-title h2{font-size:30px}
+.report-grid{gap:18px}
+.report-card{min-height:198px;background:linear-gradient(125deg,#201b19,#151413)}
+.card-art{width:29%;min-height:198px;background:radial-gradient(circle at 50% 42%,#6b2928,#2a1b19 67%,#151413)}
+.art-code{font-size:76px}
+.report-body{padding:18px 20px}
+.report-body h3{font-size:clamp(22px,1.55vw,28px);line-height:1.03}
+.report-body p{font-size:12px;line-height:1.7}
+.card-meta,.card-bottom{font-size:9px;letter-spacing:.3px}
+.project-grid{gap:17px}
+.project-card{min-height:250px;padding:20px;background:linear-gradient(145deg,#241e1b,#151413)}
+.project-info{margin-top:57px}
+.project-card h3{font-size:36px}
+.project-card p{font-size:12px;max-width:310px}
+.lower-grid{gap:34px;margin-top:48px}
+.manifesto{padding:28px;background:linear-gradient(135deg,#251b19,#151413)}
+.manifesto h2{font-size:42px}
+@media(min-width:1600px){.report-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1050px){.page-content{padding:28px 28px 56px}.hero-copy{width:62%}.hero-figure{width:44%;right:0}.figure-silhouette{right:8%}}
+@media(max-width:760px){.page-content{padding:18px 16px 42px}.hero-panel{height:410px;margin-bottom:40px}.hero-copy{width:100%;padding:34px 22px}.hero-copy h1{font-size:84px}.hero-figure{width:58%;right:-13%;opacity:.56}.figure-silhouette{width:220px;height:300px;right:10%}.figure-coordinate{display:none}.hero-foot{height:30px}.report-grid,.project-grid,.lower-grid{grid-template-columns:1fr}.report-card{min-height:170px}.card-art{min-height:170px}.project-card{min-height:215px}.section-block{margin-bottom:42px}}
+@media(max-width:420px){.hero-copy h1{font-size:72px}.hero-copy h2{letter-spacing:2px}.hero-figure{right:-24%;width:70%}.hero-foot span{font-size:6px}.report-card{min-height:155px}.card-art{min-height:155px;width:25%}.report-body{padding:12px}.report-body h3{font-size:20px}}
