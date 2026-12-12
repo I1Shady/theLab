@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import SectionTitle from "../components/SectionTitle";
 import ReportCard from "../components/ReportCard";
