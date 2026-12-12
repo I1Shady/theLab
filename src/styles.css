@@ -6,3 +6,7 @@
 .figure-caption,.figure-coordinate{z-index:3;text-shadow:0 1px 5px #000}
 .hero-figure:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,#1d1917 0%,transparent 24%,#100e0d33 100%),linear-gradient(0deg,#100e0d55,transparent 35%,#100e0d22)}
 @media(max-width:760px){.hero-film-still{object-position:48% center;opacity:.72;mask-image:linear-gradient(90deg,transparent 0%,#000 18%,#000 100%)}}
+
+/* Preserve the complete two-frame reference image instead of cropping either scene. */
+.hero-film-still{object-fit:contain;object-position:center;background:#090a09;mask-image:linear-gradient(90deg,transparent 0%,#000 9%,#000 100%);}
+@media(max-width:760px){.hero-film-still{object-fit:contain;object-position:center;mask-image:linear-gradient(90deg,transparent 0%,#000 8%,#000 100%);}}
