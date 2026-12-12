@@ -16,10 +16,10 @@ export default function Home() {
         <p>A place to document the journey —<br/>from <b>ideas</b> to real solutions.</p>
         <Link className="primary-button" to="/notes">Explore the Lab <ArrowRight size={16}/></Link>
       </div>
-      <div className="hero-figure" aria-label="A gritty Detroit-inspired portrait">
+      <div className="hero-figure" aria-label="8 Mile film still featuring Eminem">
         <div className="figure-halo"/>
+        <img className="hero-film-still" src="/images/8-mile-hero.webp" alt="Eminem in two scenes from 8 Mile" />
         <div className="figure-caption">NO SHORTCUTS.<br/>JUST THE PROCESS.</div>
-        <div className="figure-silhouette"><span>BUILT<br/>NOT<br/><b>GIVEN.</b></span></div>
         <div className="figure-coordinate">DETROIT / MI<br/>42°19' N — 83°02' W</div>
       </div>
       <div className="hero-stamp">EST.<br/><b>2026</b><br/>DETROIT<br/>MINDSET</div>
