@@ -18,7 +18,7 @@ export default function Home() {
       </div>
       <div className="hero-figure" aria-label="8 Mile film still featuring Eminem">
         <div className="figure-halo"/>
-        <img className="hero-film-still" src="/images/8-mile-hero.webp" alt="Eminem in two scenes from 8 Mile" />
+        <img className="hero-film-still" src="/images/IMG_20250826_070349_467.jpg" alt="Eminem in two scenes from 8 Mile" />
         <div className="figure-caption">NO SHORTCUTS.<br/>JUST THE PROCESS.</div>
         <div className="figure-coordinate">DETROIT / MI<br/>42°19' N — 83°02' W</div>
       </div>
