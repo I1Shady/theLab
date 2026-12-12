@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, Github, MoveUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MoveUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import SectionTitle from "../components/SectionTitle";
 import ReportCard from "../components/ReportCard";
