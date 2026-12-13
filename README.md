@@ -4,6 +4,10 @@
 
 The Lab is a personal space to document the work behind the work: projects, engineering decisions, debugging investigations, code reviews, optimizations, and lessons learned.
 
+## Preview
+
+![The Lab — Home Page](./docs/assets/thelab-preview.webp)
+
 ## What lives here
 
 - **Projects** — focused pages for TradeLog, CapitalFlow, Portfolio, and future builds.
