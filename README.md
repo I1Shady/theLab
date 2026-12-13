@@ -6,7 +6,7 @@ The Lab is a personal space to document the work behind the work: projects, engi
 
 ## Preview
 
-![The Lab — Home Page](./docs/assets/thelab-preview.png)
+![The Lab — Home Page](./public/images/theLab.png)
 
 ## What lives here
 
